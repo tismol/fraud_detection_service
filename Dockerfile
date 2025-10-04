@@ -9,6 +9,7 @@ COPY app/ app/
 COPY src/ src/
 COPY models/ models/
 
-RUN mkdir -p input output
+VOLUME /app/input
+VOLUME /app/output
 
 CMD ["python", "-m", "app.app"]
